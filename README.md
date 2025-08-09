@@ -1,4 +1,4 @@
-# Form Validation
+# Form Validation (rejex)
 
 A simple **HTML**, **CSS**, and **JavaScript** project that validates form fields and shows error messages in real time.
 
